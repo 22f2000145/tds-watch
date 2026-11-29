@@ -47,9 +47,14 @@
       "title": "TDS 2026 Sep Project 1"
     },
     "p2": null,
-    "roe": null
+    "roe": {
+      "end": "",
+      "instructions_hash": "edc902d92bbf8971",
+      "start": "2026-11-29T13:00:00+05:30",
+      "title": "TDS 2026 Sep ROE"
+    }
   },
-  "last_commit": "d8feee3645534323e19dcbd4645c12592797815e",
+  "last_commit": "ce75461b6184119d2b3593b0eb7f7ca308c812f3",
   "schedule": {
     "F": {
       "content": "Final end-term (in-person)",
@@ -125,12 +130,12 @@
     },
     "ROE": {
       "content": "Remote Online Exam",
-      "due": "Sun 29 Nov, 1:45 PM",
+      "due": "Enter before 1:15 PM. 45 min from entry",
       "release": "Sun 29 Nov, 1:00 PM",
       "weight": "20%"
     }
   },
   "term": "2026-09",
-  "updated_at": "2026-11-24T06:00:13+00:00",
+  "updated_at": "2026-11-29T08:44:10+00:00",
   "version": 1
 }
