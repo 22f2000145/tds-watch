@@ -59,7 +59,7 @@
       "title": "TDS 2026 Sep ROE"
     }
   },
-  "last_commit": "8632aefa21386d89ae7bc7e74bb27a842a27aa31",
+  "last_commit": "a7a8a70ad6e9efeeda0c21ee3a98ec33c8e0f77a",
   "schedule": {
     "F": {
       "content": "Final end-term (in-person)",
@@ -105,20 +105,20 @@
     },
     "GA6": {
       "content": "Week-6",
-      "due": "Mon 07 Dec",
-      "release": "Wed 25 Nov",
+      "due": "Mon 21 Dec",
+      "release": "Wed 09 Dec",
       "weight": "—"
     },
     "GA7": {
       "content": "Week-7",
-      "due": "Mon 14 Dec",
-      "release": "Wed 02 Dec",
+      "due": "Mon 21 Dec",
+      "release": "Wed 09 Dec",
       "weight": "—"
     },
     "GA8": {
       "content": "Week-8",
-      "due": "Mon 21 Dec",
-      "release": "Wed 09 Dec",
+      "due": "Mon 28 Dec",
+      "release": "",
       "weight": "—"
     },
     "P1": {
@@ -133,7 +133,7 @@
       "release": "Wed 02 Dec",
       "weight": "20%"
     },
-    "ROE": {
+    "ROE<br>ROE practice": {
       "content": "Remote Online Exam",
       "due": "Enter before 1:15 PM. 45 min from entry",
       "release": "Sun 29 Nov, 1:00 PM",
@@ -141,6 +141,6 @@
     }
   },
   "term": "2026-09",
-  "updated_at": "2026-12-07T03:29:01+00:00",
+  "updated_at": "2026-12-07T15:17:10+00:00",
   "version": 1
 }
