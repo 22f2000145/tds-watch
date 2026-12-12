@@ -39,7 +39,7 @@
     },
     "ga6": {
       "end": "2026-12-20T23:59:59.999+05:30",
-      "instructions_hash": "0899f71bd3f7889d",
+      "instructions_hash": "8170149e875e96cc",
       "start": "2026-12-08T00:00:00+05:30",
       "title": "TDS 2026 Sep GA6"
     },
@@ -59,7 +59,7 @@
       "title": "TDS 2026 Sep ROE"
     }
   },
-  "last_commit": "a7a8a70ad6e9efeeda0c21ee3a98ec33c8e0f77a",
+  "last_commit": "81a84bf9f5a9f1ad5614fdace727163a516fa854",
   "schedule": {
     "F": {
       "content": "Final end-term (in-person)",
@@ -141,6 +141,6 @@
     }
   },
   "term": "2026-09",
-  "updated_at": "2026-12-07T15:17:10+00:00",
+  "updated_at": "2026-12-12T07:42:57+00:00",
   "version": 1
 }
